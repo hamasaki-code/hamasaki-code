@@ -15,15 +15,6 @@ I build with Flutter, Next.js, and Ruby on Rails, and also work on game developm
   </a>
 </p>
 
-## About
-
-I am a web application engineer based in Japan.
-
-My main areas of work are Flutter, Next.js, and Ruby on Rails.
-
-I also work on game development as a side project using Verse and UEFN.  
-In addition, my university graduation research involved development with Unity.
-
 ## Tech Stack
 
 <p>
@@ -43,7 +34,6 @@ In addition, my university graduation research involved development with Unity.
 ## Current Focus
 
 - Mobile app development with Flutter
-- Web development with Next.js and Ruby on Rails
 - Game-related development with Verse and UEFN
 - Personal product development
 
